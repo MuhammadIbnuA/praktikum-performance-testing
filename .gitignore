@@ -1,0 +1,8 @@
+# Daftar putih: hanya berkas mahasiswa yang boleh masuk repo (kunci dosen TIDAK).
+*
+!.gitignore
+!README.md
+!server_tiket.py
+!locustfile.py
+!Praktikum 9 - Modul Performance Testing.docx
+!Praktikum 9 - Lembar Kerja.xlsx
